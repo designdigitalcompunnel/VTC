@@ -1,0 +1,97 @@
+VIRGINIA TOURISM WEBSITE CONCEPT — IMAGE CREDITS
+
+All editorial photographs used in this concept are loaded from Pexels CDN URLs.
+The individual Pexels photo pages list the images as free to use under the Pexels License.
+Please re-check the current license and attribution requirements before production use.
+
+1. Shenandoah / Blue Ridge mountain landscape
+   Photographer: James Mirakian
+   https://www.pexels.com/photo/shenandoah-national-park-3x2-60mm-27646712/
+
+2. Blue Ridge mountain overlook
+   Photographer: James Mirakian
+   https://www.pexels.com/photo/shenandoah-national-park-5x7-65mm-27552762/
+
+3. Colonial Williamsburg architecture
+   Photographer: Brian Magill
+   https://www.pexels.com/photo/historic-williamsburg-va-13005864/
+
+4. Richmond skyline and James River
+   Photographer: Cristian Loayza
+   https://www.pexels.com/photo/richmond-virginia-city-skyline-with-james-river-39944216/
+
+5. Virginia Beach wave
+   Photographer: Jay Antol
+   https://www.pexels.com/photo/ocean-waves-4617396/
+
+6. Forest waterfall
+   Photographer: Vaidas Vaiciulis
+   https://www.pexels.com/photo/a-beautiful-waterfall-in-the-forest-8513697/
+
+7. Coastal oyster dish
+   Photographer: Rachel Claire
+   https://www.pexels.com/photo/seafood-dinner-served-in-restaurant-5865315/
+
+8. Vineyard rows
+   Photographer: Michaela St
+   https://www.pexels.com/photo/lush-green-vineyard-rows-in-symmetrical-pattern-37227749/
+
+9. Kayaking / outdoor adventure
+   Photographer: Andris Bergmanis
+   https://www.pexels.com/photo/a-person-riding-red-kayak-in-the-river-7850715/
+
+IMAGE DELIVERY NOTE
+Images are referenced from the Pexels CDN rather than bundled locally, so the site needs an internet connection to display them.
+No AI-generated images are used in the updated HTML. The attached Virginia is for Lovers logo supplied by the user is included locally at assets/virginia-is-for-lovers.png.
+No video files were present in the supplied template ZIP; no video assets have been added.
+
+UPDATED IMAGE SOURCES
+All replacement editorial photographs are loaded from Unsplash image CDN URLs under the Unsplash License. Each content image slot across the homepage and Things to Do page has a distinct image URL; no photograph URL is reused between the two pages.
+
+Image URLs used:
+https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2400&q=88
+https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2400&q=88
+https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1800&q=88
+https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=2000&q=88
+https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1800&q=88
+
+
+IMAGE REPLACEMENTS — Virginia Tourism v4
+Only the five requested image slots were changed in this update. Replacement photographs are hosted by Pexels and listed as free to use on their Pexels photo pages:
+- Homepage hero — K T, Scenic View of Blue Ridge Mountains in Fall (Pexels photo 37411051): https://www.pexels.com/photo/scenic-view-of-blue-ridge-mountains-in-fall-37411051/
+- Plan Your Trip hero — Connor Scott McManus, A Roadway Near Mountains (Pexels photo 13258048): https://www.pexels.com/photo/a-roadway-near-mountains-13258048/
+- Stay planning / Mountain getaways — Peter Fazekas, Wooden Cottage on Grassy Mountain Slope (Pexels photo 19011454): https://www.pexels.com/photo/wooden-cottage-on-grassy-mountain-slope-19011454/
+- Stay planning / Nature and outdoor experiences — Utkarsh Malviya, Hiking Adventure Through Lush Green Forest (Pexels photo 30560222): https://www.pexels.com/photo/hiking-adventure-through-lush-green-forest-30560222/
+- Explore Virginia right-side image — Tristan W, Scenic View of Blue Ridge Mountains in Virginia (Pexels photo 36503020): https://www.pexels.com/photo/scenic-view-of-blue-ridge-mountains-in-virginia-36503020/
+
+All other image placements, text, layout, styling, navigation, and interactions are unchanged in this image-only revision.
+
+
+HERO IMAGE REPLACEMENTS — follow-up
+- Homepage hero: Lilly Grace, Blue Ridge Mountain Scenic Landscape View, Pexels photo 33220008 (5573 × 3715): https://www.pexels.com/photo/blue-ridge-mountain-scenic-landscape-view-33220008/
+- Plan Your Trip hero: Mohan Nannapaneni, A Concrete Road Between Green Trees Under the Blue Sky and White Clouds, Pexels photo 6095355 (6564 × 4380), described as a scenic highway in Virginia: https://www.pexels.com/photo/a-concrete-road-between-green-trees-under-the-blue-sky-and-white-clouds-6095355/
+Both Pexels pages list the images as free to download/use under the Pexels License.
+
+
+HOMEPAGE HERO — latest replacement
+- FBO Media, Autumn Landscape in Blue Ridge Mountains (Pexels photo 40557044), 5164 × 3445. Free download under the Pexels License.
+- Photo page: https://www.pexels.com/photo/autumn-landscape-in-blue-ridge-mountains-40557044/
+- Direct image: https://images.pexels.com/photos/40557044/pexels-photo-40557044.jpeg?cs=srgb&dl=pexels-fbo-media-535159577-40557044.jpg&fm=jpg
